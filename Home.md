@@ -8,14 +8,14 @@ For the new user, consider the following sequence:
 1. Browse the tools under Device, including Details, LogCat, Shell and Keystore.
 
 ## Decompile your first app.  
-Although it is large and complex, you can start with DeepDive if you like.  
+Although it is large and complex, you can start with DeepDive if you like or you can 
+choose a smaller app like [DIVA - Damn Insecure and vulnerable App for Android](https://nuvolect.com/deepdive/jakhar.aseem.diva.apk).  
 
-1. Select Apps, under "Installed Apps" enter "deepdive".
+1. Select Apps, under "Installed Apps" enter "diva".
 1. First select the info icon ( i ), note the metrics, permissions and flags.
 1. Select "Extract APK"
 1. Select "Unpack APK"
 1. Select the topmost Folder icon under "Finder", and browse app files. Return to the Decompile page.
-1. Select Optimize DEX. DeepDive has 62 DEX files, this will take 2 to 10 minutes depending on the speed of your device.
 1. Select "Decompile with Jadx". This can take 10 minutes to more than an hour, depending on the speed of your device.
 
 ## Search app contents  
