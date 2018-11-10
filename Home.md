@@ -16,10 +16,11 @@ choose a smaller app like [DIVA - Damn Insecure and vulnerable App for Android](
 
 1. Select Apps, under "Installed Apps" enter "diva".
 1. First select the info icon ( i ), note the metrics, permissions and flags.
+1. Next select the gear icon. 
 1. Select "Extract APK"
 1. Select "Unpack APK"
-1. Select the topmost Folder icon under "Finder", and browse app files. Return to the Decompile page.
-1. Select "Decompile with Jadx". This can take 10 minutes to more than an hour, depending on the speed of your device.
+1. Select the Folder icon in the Extract APK row, and browse app files. Return to the Decompile page.
+1. Select "Decompile with Jadx". This can take a few seconds or a even a few minutes depending on the speed of your device.
 
 ## Search app contents  
 
