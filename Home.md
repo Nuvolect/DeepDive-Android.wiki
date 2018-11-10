@@ -6,6 +6,9 @@ For the new user, consider the following sequence:
 1. Setup the [Username and Password](Login-Help).
 1. Use the web app for best experience, the IP address is on the home screen.
 1. Browse the tools under Device, including Details, LogCat, Shell and Keystore.
+1. Decompile your first app, notes below.
+
+To shut down the DeepDive web server, exit the app with the back button. For long running tasks you can switch to another app and DeepDive will continue in the background.
 
 ## Decompile your first app.  
 Although it is large and complex, you can start with DeepDive if you like or you can 
