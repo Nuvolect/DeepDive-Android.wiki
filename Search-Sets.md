@@ -9,7 +9,7 @@ This basic search set exposes code fundamental to application security.
 <br>
 
 |	Query	           | Description |
-|-----------------------|-------------|
+|----------------------|-------------|
 | password	           | Common security key
 | passphrase	       | Common security key
 | keystore.bks	       | Bouncy Castle Keystore
